@@ -6,4 +6,4 @@ A arquitetura do sistema se baseia em um conjunto de dois serviços que atuam co
 
 ## Representação
 
-
+![Arquitetura](https://github.com/gustapinto/fatec_dsm_pi_terceiro_semestre/blob/main/entregas/imagens/arquitetura_de_m%C3%B3dulos_e_servi%C3%A7os.png)
